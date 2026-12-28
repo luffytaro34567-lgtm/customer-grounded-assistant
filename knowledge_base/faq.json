@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How can I track my order?",
+    "answer": "Customers can track their orders using the tracking link sent to their registered email address.",
+    "category": "orders"
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "Customers can return eligible products within 7 days of delivery, provided the product is unused and in its original packaging.",
+    "category": "returns"
+  },
+  {
+    "question": "How long do refunds take?",
+    "answer": "Approved refunds are generally processed within 5 to 7 business days.",
+    "category": "refunds"
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "ShopEase accepts UPI, debit cards, credit cards and net banking.",
+    "category": "payments"
+  },
+  {
+    "question": "How much does delivery cost?",
+    "answer": "Standard delivery costs Rs. 50. Orders above Rs. 999 qualify for free standard delivery.",
+    "category": "delivery"
+  },
+  {
+    "question": "How can I reset my password?",
+    "answer": "Click Forgot Password on the login page and follow the instructions sent to your registered email address.",
+    "category": "account"
+  }
+]
